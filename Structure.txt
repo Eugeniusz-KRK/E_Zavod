@@ -1,5 +1,3 @@
-📂 Базова папка: C:/Users/User/Desktop/E_Zavod/GitHub
-
    └── 📁 config
    └── 📁 Database
    └── 📁 gui
@@ -161,4 +159,5 @@
 📂 settings
    └── 📄 settings_launcher.py
 ------------------------
+
 
